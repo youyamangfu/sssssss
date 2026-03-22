@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>跳转中...</title>
+</head>
+<body>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var ymCode = (params.get("ymCode") || "").trim();
+      var next = "./index.html?view=material-company";
+      if (ymCode) {
+        next += "&ymCode=" + encodeURIComponent(ymCode);
+      }
+      window.location.replace(next);
+    })();
+  </script>
+</body>
+</html>

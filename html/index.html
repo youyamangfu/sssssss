@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>欢迎来到登士柏西诺德口腔修复产品认证系统</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="page page-login">
+  <main>
+    <section id="view-login" data-view="login" class="view-block">
+      <main class="login-wrapper">
+        <section class="top-banner">
+          <img class="top-banner-image" src="../3.jpg" alt="顶部品牌区域">
+        </section>
+        <header class="hero-title">
+          <h1>登士柏西诺德</h1>
+          <h2>口腔修复产品认证系统</h2>
+        </header>
+        <section class="visual-strip" aria-label="产品形象图">
+          <img class="strip-photo-single" src="../1.jpg" alt="产品形象图">
+        </section>
+        <section class="query-block">
+          <p class="query-tip">感谢您选用登士柏西诺德公司产品，请输入义齿编号：</p>
+          <form id="query-form" class="query-form" novalidate>
+            <input id="ym-code" name="ymCode" class="input" type="text" maxlength="32" placeholder="义齿编号" autocomplete="off" required>
+            <button type="submit" class="btn">确认查询</button>
+          </form>
+        </section>
+      </main>
+    </section>
+
+    <section id="view-result" data-view="result" class="view-block" style="display:none;">
+      <main class="legacy-page">
+        <section class="legacy-banner">
+          <img class="legacy-banner-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="../3.jpg" alt="顶部图片" loading="lazy" decoding="async" fetchpriority="low">
+        </section>
+        <section class="legacy-title-wrap" style="margin: 4% auto 5%;">
+          <p class="legacy-textbig">修复产品认证系统</p>
+        </section>
+        <section class="legacy-intro">
+          <div class="legacy-card">
+            <div class="legacy-card-image">
+              <img class="legacy-card-image-raw" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="../4.jpg" alt="结果主图" style="width: 80%; height: auto; display: block; margin: 0 auto;" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+            <a class="legacy-card-link" id="to-material-link" href="./index.html?view=material-company">
+              <div class="legacy-card-title" style="width: 80%; margin: 50px auto 0;">材料公司介绍</div>
+            </a>
+          </div>
+          <div class="legacy-card legacy-card-secondary">
+            <div class="legacy-card-image legacy-card-image-pair">
+              <img class="legacy-card-pair-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="../5.png" alt="全瓷CADCAM修复产品认证配图" style="width: 80%; height: auto; display: block; margin: 0 auto;" loading="lazy" decoding="async" fetchpriority="low">
+              <img class="legacy-card-pair-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="../6.png" alt="其他修复产品认证配图" style="width: 80%; height: auto; display: block; margin: 0 auto;" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+            <div class="legacy-card-split" style="gap: 8px; margin-top: 6px;">
+              <a class="legacy-card-split-link" id="to-cadcam-link" href="./index.html?view=cadcam" data-split="cadcam">
+                <div class="legacy-card-split-item" data-split="cadcam" style="width: 80%; height: 3em; line-height: 3em; margin: 0; padding: 0; font-size: 16px; justify-self: end;">全瓷CADCAM修复产品</div>
+              </a>
+              <a class="legacy-card-split-link" href="javascript:void(0)" data-split="other">
+                <div class="legacy-card-split-item" data-split="other" style="width: 80%; height: 3em; line-height: 3em; margin: 0; padding: 0; font-size: 16px; justify-self: start;">其他修复产品认证</div>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </section>
+
+    <section id="view-material-company" data-view="material-company" class="view-block" style="display:none;">
+      <main class="legacy-page">
+        <section class="legacy-banner">
+          <img class="legacy-banner-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="../3.jpg" alt="顶部图片" loading="lazy" decoding="async" fetchpriority="low">
+        </section>
+        <section class="legacy-title-wrap" style="margin: 3% auto 1.5%;">
+          <p class="legacy-textbig" id="cfg-mat-title">氧化锆修复产品认证系统</p>
+        </section>
+        <section style="margin-top: 0;">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="../4.jpg" alt="氧化锆修复产品认证图" style="width: 72%; height: auto; display: block; margin: 0 auto;" loading="lazy" decoding="async" fetchpriority="low">
+        </section>
+        <section style="margin-top: 8px;">
+          <div class="legacy-card-title" id="cfg-brand-title" style="margin-top: 0; width: 72%; margin-left: auto; margin-right: auto;">登士柏西诺德</div>
+        </section>
+        <section style="width: 90%; margin: 16px 0 0 5%; color: #595656; font-family: 'Times New Roman', 'Microsoft YaHei', '微软雅黑', serif; line-height: 1.55; letter-spacing: -0.2px; text-align: justify; text-justify: inter-ideograph;">
+          <p id="cfg-mat-p0" style="margin: 0 0 16px; font-size: 19.66px; font-weight: 700;">登士柏西诺德 历史</p>
+          <p id="cfg-mat-p1" style="margin: 0 0 16px; font-size: 14.04px;">登士柏西诺德（NASDAQ：XRAY）是一家全球性的牙科解决方案公司，提供专业的牙科耗材、设备、技术和其它专业产品，包括CAD/CAM全瓷修复系统(CEREC)、X线影像系统、口腔综合治疗台、治疗器械、消毒系统，以及在根管、修复、技工和种植领域的专用产品和耗材的研发、生产和销售。</p>
+          <p id="cfg-mat-p2" style="margin: 0 0 16px; font-size: 14.04px;">公司成立于2016 年，源自于美国登士柏和德国西诺德的对等合并。基于两家企业各自100多年的历史，公司在牙科产品、技术研发和数字化治疗方面为全球树立了标杆，是全球牙科诊所、医院、技工所和授权经销商赖以信赖的合作伙伴。</p>
+          <p id="cfg-mat-p3" style="margin: 0; font-size: 14.04px;">登士柏西诺德全球总部位于美国宾夕法尼亚州约克县，国际业务总部位于奥地利萨尔茨堡市。公司在全世界 40 多个国家拥有约15,000名员工，在120个国家拥有销售机构，向全世界的医生和患者提供“更优质”、“更安全”和“更快捷”的牙齿保健服务。</p>
+        </section>
+        <section style="width: 80%; margin: 24px auto 40px; text-align:center;">
+          <a id="material-back-link" href="./index.html?view=result" class="btn" style="display:inline-block; text-decoration:none;">返回结果页</a>
+        </section>
+      </main>
+    </section>
+
+    <section id="view-cadcam" data-view="cadcam" class="view-block" style="display:none;">
+      <main class="legacy-page">
+        <section class="legacy-banner">
+          <img class="legacy-banner-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="../3.jpg" alt="顶部图片" loading="lazy" decoding="async" fetchpriority="low">
+        </section>
+        <section class="legacy-title-wrap" style="margin-top: 3%; margin-bottom: 5%;">
+          <p class="legacy-textbig">全瓷CADCAM修复产品认证系统</p>
+        </section>
+        <section style="width: 90%; margin: 0 auto 3%; color: #595656; font-size: 15px; line-height: 1.45; font-family: 'Microsoft YaHei', '微软雅黑', sans-serif; letter-spacing: 0;">
+          <p style="margin: 0;">
+            尊敬的女士/先生:<br>
+            灵犀<span style="font-family: 'Times New Roman', Times, serif;">Celtra®</span>是新一代的高强度玻璃陶瓷，全称氧化锆增强型硅酸锂 — 英文缩写<span style="font-family: 'Times New Roman', Times, serif;">ZLS</span>。 本次材料使用的灵犀<span style="font-family: 'Times New Roman', Times, serif;">Celtra® Duo</span>切削成型陶瓷(<span style="font-family: 'Times New Roman', Times, serif;">machined ceramic</span>)是指通过机械切削工艺(数控铣床或靠模铣）制作口腔修复体的整块(<span style="font-family: 'Times New Roman', Times, serif;">monolithic</span>)陶瓷材料。
+          </p>
+        </section>
+        <section style="width: 100%; margin: 2% auto 0; color: #1f3654; font-size: 16px; line-height: 1.5; font-family: 'Microsoft YaHei', '微软雅黑', sans-serif;">
+          <div class="cadcam-row" style="border-top: 1px solid #d9d9d9; padding: 10px 0;">
+            <span>义齿编号：</span>
+            <span id="cadcam-ym-code" style="font-family: 'Times New Roman', Times, serif;"></span>
+          </div>
+          <div class="cadcam-row" style="border-top: 1px solid #d9d9d9; padding: 10px 0;">
+            <span>患者姓名：</span>
+            <span id="cfg-patient-name" style="font-family: 'Times New Roman', Times, serif;">KENNY LEE</span>
+          </div>
+          <div class="cadcam-row" style="border-top: 1px solid #d9d9d9; padding: 10px 0;">
+            <span>原材料产地：</span>
+            <span id="cfg-origin">德国</span>
+          </div>
+          <div class="cadcam-row" style="border-top: 1px solid #d9d9d9; padding: 10px 0;">
+            <span>义齿制作单位：</span>
+            <span id="cfg-manufacturer">河南省皓齿邦医疗器械有限公司</span>
+          </div>
+          <div class="cadcam-row" style="border-top: 1px solid #d9d9d9; padding: 10px 0;">
+            <span>义齿设计师：</span>
+            <span id="cfg-designer" style="font-family: 'Times New Roman', Times, serif;">10001</span>
+          </div>
+          <div class="cadcam-row" style="border-top: 1px solid #d9d9d9; padding: 10px 0;">
+            <span>义齿切削日期：</span>
+            <span id="cfg-cut-date" style="font-family: 'Times New Roman', Times, serif;">2025-05-23</span>
+          </div>
+          <div class="cadcam-row" style="border-top: 1px solid #d9d9d9; padding: 10px 0;">
+            <span>治疗项目描述：</span>
+            <span id="cfg-treatment">灵犀瓷</span>
+          </div>
+          <div class="cadcam-row" style="border-top: 1px solid #d9d9d9; border-bottom: 1px solid #d9d9d9; padding: 10px 0;">
+            <span>牙（颗）：</span>
+            <span id="cfg-tooth-count" style="font-family: 'Times New Roman', Times, serif;">16</span>
+          </div>
+        </section>
+        <section style="width: 100%; margin: 22px auto 0; color: #1f3654; font-size: 16px; line-height: 1.5; font-family: 'Microsoft YaHei', '微软雅黑', sans-serif;">
+          <div class="cadcam-row cadcam-row-media" style="border-bottom: 1px solid #d9d9d9; padding: 10px 0 14px;">
+            <span>牙位：</span>
+            <div>
+              <img id="cfg-tooth-pos-img" src="" alt="牙位图（可自行插入）" style="max-width: 320px; width: 80%; height: auto; display: block;" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="cadcam-row cadcam-row-media" style="border-bottom: 1px solid #d9d9d9; padding: 10px 0 14px;">
+            <span>产品示意图：</span>
+            <div class="product-media-wrap">
+              <img id="cfg-prod-img1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="../7.png" alt="产品示意图1" style="max-width: 520px; width: 80%; height: auto; display: block;" loading="lazy" decoding="async" fetchpriority="low">
+              <img id="cfg-prod-img2" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="../8.png" alt="产品示意图2" style="max-width: 520px; width: 80%; height: auto; display: block;" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+          </div>
+        </section>
+        <section style="width: 80%; margin: 24px auto 40px; text-align:center;">
+          <a id="cadcam-back-link" href="./index.html?view=result" class="btn" style="display:inline-block; text-decoration:none;">返回结果页</a>
+        </section>
+      </main>
+    </section>
+  </main>
+
+  <div id="otherRepairModal" style="position: fixed; inset: 0; background: rgba(0,0,0,0.45); display: none; align-items: center; justify-content: center; z-index: 9999;">
+    <div style="background: #fff; width: min(90%, 420px); border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); overflow: hidden; font-family: 'Microsoft YaHei', '微软雅黑', sans-serif; color: #1f3654;">
+      <div style="padding: 18px 20px; border-bottom: 1px solid #f0f0f0; font-size: 16px; font-weight: 600;">提示</div>
+      <div style="padding: 22px 20px; font-size: 15px; line-height: 1.8;">请点击按钮“全瓷CADCAM修复产品认证”</div>
+      <div style="display: flex; gap: 12px; justify-content: flex-end; padding: 14px 16px; background: #fafafa; border-top: 1px solid #f0f0f0;">
+        <button id="otherRepairConfirmBtn" style="appearance: none; border: none; background: #1f3654; color: #fff; padding: 8px 16px; border-radius: 6px; font-size: 14px; cursor: pointer;">确定</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/config.js"></script>
+  <script>
+    (function () {
+      var views = ["login", "result", "material-company", "cadcam"];
+      function debugLog(runId, hypothesisId, location, message, data) {
+        // #region agent log
+        fetch('http://127.0.0.1:7247/ingest/6dc07276-2097-4dbd-af75-0f9d46bcea4d',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({runId:runId,hypothesisId:hypothesisId,location:location,message:message,data:data,timestamp:Date.now()})}).catch(function () {});
+        // #endregion
+      }
+
+      // Early boot diagnostics
+      debugLog("pre-fix", "H0", "index.html:init", "boot", {
+        locationHref: window.location.href,
+        baseURI: document.baseURI || null,
+        origin: window.location.origin || null
+      });
+
+      // Global error observers (resource and script)
+      window.addEventListener("error", function (e) {
+        var target = e.target || null;
+        var isResource = !!(target && target.tagName && (target.tagName === "LINK" || target.tagName === "SCRIPT" || target.tagName === "IMG"));
+        debugLog("pre-fix", "HERR", "index.html:global-error", "window-error", {
+          message: e.message || null,
+          filename: e.filename || null,
+          lineno: e.lineno || null,
+          colno: e.colno || null,
+          resourceTag: isResource ? target.tagName : null,
+          resourceSrc: isResource ? (target.src || target.href || null) : null
+        });
+      }, true);
+
+      window.addEventListener("unhandledrejection", function (e) {
+        var reason = e && e.reason != null ? String(e.reason) : null;
+        debugLog("pre-fix", "HERR", "index.html:unhandledrejection", "promise-rejection", {
+          reason: reason
+        });
+      });
+
+      function getParam(name) {
+        var params = new URLSearchParams(window.location.search);
+        return (params.get(name) || "").trim();
+      }
+
+      function updateUrl(view, ymCode) {
+        var next = "./index.html?view=" + encodeURIComponent(view);
+        if (ymCode) {
+          next += "&ymCode=" + encodeURIComponent(ymCode);
+        }
+        window.location.href = next;
+      }
+
+      function renderView(view) {
+        var valid = views.indexOf(view) >= 0 ? view : "login";
+        for (var i = 0; i < views.length; i += 1) {
+          var name = views[i];
+          var node = document.getElementById("view-" + name);
+          if (node) {
+            node.style.display = name === valid ? "" : "none";
+          }
+        }
+        if (valid === "login") {
+          document.body.className = "page page-login";
+        } else {
+          document.body.className = "page page-result";
+        }
+        debugLog("pre-fix", "H1", "index.html:renderView", "view-rendered", {
+          requestedView: view,
+          effectiveView: valid,
+          bodyClass: document.body.className
+        });
+        hydrateViewImages(valid);
+      }
+
+      function hydrateViewImages(view) {
+        var containers = [];
+        var main = document;
+        if (view === "result") containers.push(document.getElementById("view-result"));
+        if (view === "material-company") containers.push(document.getElementById("view-material-company"));
+        if (view === "cadcam") containers.push(document.getElementById("view-cadcam"));
+        // Always keep current document as fallback to resolve dynamic image ids safely.
+        containers.push(main);
+        for (var c = 0; c < containers.length; c += 1) {
+          var container = containers[c];
+          if (!container || !container.querySelectorAll) continue;
+          var imgs = container.querySelectorAll("img[data-src]");
+          for (var i = 0; i < imgs.length; i += 1) {
+            var img = imgs[i];
+            var actual = img.getAttribute("data-src");
+            if (actual && img.getAttribute("src") !== actual) {
+              img.setAttribute("src", actual);
+            }
+          }
+        }
+      }
+
+      function formatDateTime(date) {
+        var y = date.getFullYear();
+        var m = String(date.getMonth() + 1).padStart(2, "0");
+        var d = String(date.getDate()).padStart(2, "0");
+        var h = String(date.getHours()).padStart(2, "0");
+        var mm = String(date.getMinutes()).padStart(2, "0");
+        var s = String(date.getSeconds()).padStart(2, "0");
+        return y + "-" + m + "-" + d + " " + h + ":" + mm + ":" + s;
+      }
+
+      function bindOtherModal() {
+        var modal = document.getElementById("otherRepairModal");
+        var confirmBtn = document.getElementById("otherRepairConfirmBtn");
+        var otherBtn = document.querySelector('[data-split="other"]');
+        if (otherBtn) {
+          otherBtn.addEventListener("click", function (e) {
+            e.preventDefault();
+            if (modal) {
+              modal.style.display = "flex";
+            }
+          }, true);
+        }
+        if (confirmBtn) {
+          confirmBtn.addEventListener("click", function () {
+            if (modal) {
+              modal.style.display = "none";
+            }
+          });
+        }
+        if (modal) {
+          modal.addEventListener("click", function (e) {
+            if (e.target === modal) {
+              modal.style.display = "none";
+            }
+          });
+        }
+      }
+
+      function bindFlow() {
+        var code = getParam("ymCode");
+        var form = document.getElementById("query-form");
+        var input = document.getElementById("ym-code");
+        var resultCode = document.getElementById("result-ym-code");
+        var cadcamCode = document.getElementById("cadcam-ym-code");
+        var timeNode = document.getElementById("query-time");
+        var toMaterial = document.getElementById("to-material-link");
+        var toCadcam = document.getElementById("to-cadcam-link");
+        var materialBack = document.getElementById("material-back-link");
+        var cadcamBack = document.getElementById("cadcam-back-link");
+        var cfg = (window && window.SITE_CONFIG) ? window.SITE_CONFIG : null;
+
+        if (resultCode) {
+          resultCode.textContent = code || "";
+        }
+        if (cadcamCode) {
+          cadcamCode.textContent = code || "";
+        }
+        if (timeNode) {
+          timeNode.textContent = formatDateTime(new Date());
+        }
+
+        // Apply central config overrides
+        if (cfg && cfg.cadcam) {
+          var c = cfg.cadcam;
+          var el;
+          el = document.getElementById("cfg-patient-name"); if (el && c.patientName) el.textContent = c.patientName;
+          el = document.getElementById("cfg-origin"); if (el && c.originCountry) el.textContent = c.originCountry;
+          el = document.getElementById("cfg-manufacturer"); if (el && c.manufacturer) el.textContent = c.manufacturer;
+          el = document.getElementById("cfg-designer"); if (el && c.designerId) el.textContent = c.designerId;
+          el = document.getElementById("cfg-cut-date"); if (el && c.cutDate) el.textContent = c.cutDate;
+          el = document.getElementById("cfg-treatment"); if (el && c.treatmentDesc) el.textContent = c.treatmentDesc;
+          el = document.getElementById("cfg-tooth-count"); if (el && c.toothCount) el.textContent = c.toothCount;
+          el = document.getElementById("cfg-tooth-pos-img"); if (el && typeof c.toothPositionImage === "string") el.src = c.toothPositionImage;
+          el = document.getElementById("cfg-prod-img1"); if (el && typeof c.productImage1 === "string") el.setAttribute("data-src", c.productImage1);
+          el = document.getElementById("cfg-prod-img2"); if (el && typeof c.productImage2 === "string") el.setAttribute("data-src", c.productImage2);
+        }
+        if (cfg && cfg.materialCompany) {
+          var m = cfg.materialCompany;
+          var brand = document.getElementById("cfg-brand-title");
+          if (brand && m.brandTitle) brand.textContent = m.brandTitle;
+          var p1 = document.getElementById("cfg-mat-p1");
+          var p2 = document.getElementById("cfg-mat-p2");
+          var p3 = document.getElementById("cfg-mat-p3");
+          if (Array.isArray(m.paragraphs)) {
+            if (p1 && m.paragraphs[0] != null) p1.textContent = m.paragraphs[0];
+            if (p2 && m.paragraphs[1] != null) p2.textContent = m.paragraphs[1];
+            if (p3 && m.paragraphs[2] != null) p3.textContent = m.paragraphs[2];
+          }
+        }
+
+        var withCode = code ? ("&ymCode=" + encodeURIComponent(code)) : "";
+        if (toMaterial) toMaterial.href = "./index.html?view=material-company" + withCode;
+        if (toCadcam) toCadcam.href = "./index.html?view=cadcam" + withCode;
+        if (materialBack) materialBack.href = "./index.html?view=result" + withCode;
+        if (cadcamBack) cadcamBack.href = "./index.html?view=result" + withCode;
+
+        if (form && input) {
+          form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            var ymCode = input.value.trim();
+            if (!ymCode) {
+              input.focus();
+              alert("请输入义码后再查询。");
+              return;
+            }
+            var allowed = (window && window.ALLOWED_YM_CODE) ? String(window.ALLOWED_YM_CODE).trim() : "";
+            if (allowed && ymCode !== allowed) {
+              alert("义齿编号不正确，请确认后再试。");
+              return;
+            }
+            updateUrl("result", ymCode);
+          });
+        }
+      }
+
+      function logHeroComputedSizes(runId) {
+        var h1 = document.querySelector(".hero-title h1");
+        var h2 = document.querySelector(".hero-title h2");
+        var h1Size = h1 ? window.getComputedStyle(h1).fontSize : null;
+        var h2Size = h2 ? window.getComputedStyle(h2).fontSize : null;
+        var h1Text = h1 ? h1.textContent : null;
+        var h2Text = h2 ? h2.textContent : null;
+        debugLog(runId, "H2", "index.html:logHeroComputedSizes", "hero-computed-font-size", {
+          h1Exists: !!h1,
+          h2Exists: !!h2,
+          h1Size: h1Size,
+          h2Size: h2Size,
+          h1Text: h1Text,
+          h2Text: h2Text,
+          windowInnerWidth: window.innerWidth
+        });
+      }
+
+      function logStylesheetState(runId) {
+        var hasStyleSheet = false;
+        var cssHrefMatched = false;
+        for (var i = 0; i < document.styleSheets.length; i += 1) {
+          var href = document.styleSheets[i] && document.styleSheets[i].href ? document.styleSheets[i].href : "";
+          if (href) hasStyleSheet = true;
+          if (href.indexOf("assets/css/style.css") >= 0) cssHrefMatched = true;
+        }
+        debugLog(runId, "H3", "index.html:logStylesheetState", "stylesheet-state", {
+          styleSheetCount: document.styleSheets.length,
+          hasStyleSheet: hasStyleSheet,
+          cssHrefMatched: cssHrefMatched,
+          locationHref: window.location.href
+        });
+      }
+
+      function logDisplayContext(runId) {
+        var hero = document.querySelector(".hero-title");
+        var bannerImg = document.querySelector(".top-banner-image");
+        var heroRect = hero ? hero.getBoundingClientRect() : null;
+        var bannerRect = bannerImg ? bannerImg.getBoundingClientRect() : null;
+        debugLog(runId, "H5", "index.html:logDisplayContext", "display-context", {
+          devicePixelRatio: window.devicePixelRatio || null,
+          viewportScale: (window.visualViewport && window.visualViewport.scale) ? window.visualViewport.scale : null,
+          heroVisible: !!(hero && heroRect && heroRect.width > 0 && heroRect.height > 0),
+          bannerVisible: !!(bannerImg && bannerRect && bannerRect.width > 0 && bannerRect.height > 0),
+          heroRect: heroRect ? { width: heroRect.width, height: heroRect.height, top: heroRect.top } : null,
+          bannerRect: bannerRect ? { width: bannerRect.width, height: bannerRect.height, top: bannerRect.top } : null
+        });
+      }
+
+      function logButtonMetrics(runId) {
+        var btn = document.querySelector(".btn");
+        var cs = btn ? window.getComputedStyle(btn) : null;
+        var rect = btn ? btn.getBoundingClientRect() : null;
+        debugLog(runId, "H6", "index.html:logButtonMetrics", "button-metrics", {
+          btnExists: !!btn,
+          text: btn ? btn.textContent : null,
+          width: rect ? rect.width : null,
+          height: rect ? rect.height : null,
+          fontSize: cs ? cs.fontSize : null,
+          lineHeight: cs ? cs.lineHeight : null,
+          paddingTop: cs ? cs.paddingTop : null,
+          paddingBottom: cs ? cs.paddingBottom : null,
+          maxWidth: cs ? cs.maxWidth : null
+        });
+      }
+
+      function logImageMetrics(runId) {
+        var imgs = Array.prototype.slice.call(document.querySelectorAll(".legacy-page img, .visual-strip img"));
+        var total = imgs.length;
+        var heavy = imgs.map(function (img) {
+          var rect = img.getBoundingClientRect();
+          return {
+            src: img.currentSrc || img.src,
+            clientWidth: rect.width,
+            clientHeight: rect.height,
+            naturalWidth: img.naturalWidth,
+            naturalHeight: img.naturalHeight,
+            loading: img.getAttribute("loading") || null
+          };
+        });
+        debugLog(runId, "H7", "index.html:logImageMetrics", "image-metrics", {
+          count: total,
+          list: heavy.slice(0, 8) // limit payload
+        });
+      }
+
+      function logSplitTextFit(runId) {
+        var items = Array.prototype.slice.call(document.querySelectorAll(".legacy-card-split-item"));
+        var data = items.map(function (el) {
+          return {
+            text: (el.textContent || "").trim(),
+            clientWidth: el.clientWidth,
+            scrollWidth: el.scrollWidth,
+            clientHeight: el.clientHeight,
+            scrollHeight: el.scrollHeight,
+            fontSize: window.getComputedStyle(el).fontSize,
+            wraps: el.scrollHeight > el.clientHeight || el.scrollWidth > el.clientWidth
+          };
+        });
+        debugLog(runId, "H8", "index.html:logSplitTextFit", "split-text-fit", {
+          count: data.length,
+          items: data
+        });
+      }
+
+      function logCadcamRowLayout(runId) {
+        var rows = Array.prototype.slice.call(document.querySelectorAll("#view-cadcam .cadcam-row"));
+        var sampled = rows.slice(0, 8).map(function (row) {
+          var cells = row.querySelectorAll("span, div");
+          var left = cells[0];
+          var right = cells[1];
+          var leftRect = left ? left.getBoundingClientRect() : null;
+          var rightRect = right ? right.getBoundingClientRect() : null;
+          return {
+            leftText: left ? (left.textContent || "").trim() : "",
+            rightTextLen: right ? ((right.textContent || "").trim().length) : 0,
+            rowWidth: row.getBoundingClientRect().width,
+            leftRightGap: (leftRect && rightRect) ? Math.round(rightRect.left - leftRect.right) : null,
+            rightWraps: right ? (right.scrollHeight > right.clientHeight || right.scrollWidth > right.clientWidth) : null,
+            template: row.style.gridTemplateColumns || null
+          };
+        });
+        debugLog(runId, "H9", "index.html:logCadcamRowLayout", "cadcam-row-layout", {
+          viewVisible: document.getElementById("view-cadcam") ? document.getElementById("view-cadcam").style.display !== "none" : null,
+          count: rows.length,
+          windowInnerWidth: window.innerWidth,
+          samples: sampled
+        });
+      }
+
+      function logLoginSpacingMetrics(runId) {
+        var hero = document.querySelector(".page-login .hero-title");
+        var visual = document.querySelector(".page-login .visual-strip");
+        var tip = document.querySelector(".page-login .query-tip");
+        var input = document.querySelector(".page-login #ym-code");
+        var heroRect = hero ? hero.getBoundingClientRect() : null;
+        var visualRect = visual ? visual.getBoundingClientRect() : null;
+        var tipRect = tip ? tip.getBoundingClientRect() : null;
+        var inputRect = input ? input.getBoundingClientRect() : null;
+        var visualStyle = visual ? window.getComputedStyle(visual) : null;
+        var tipStyle = tip ? window.getComputedStyle(tip) : null;
+        debugLog(runId, "H10", "index.html:logLoginSpacingMetrics", "login-spacing-metrics", {
+          viewportWidth: window.innerWidth,
+          viewportHeight: window.innerHeight,
+          heroBottomToVisualTop: (heroRect && visualRect) ? Math.round(visualRect.top - heroRect.bottom) : null,
+          visualBottomToTipTop: (visualRect && tipRect) ? Math.round(tipRect.top - visualRect.bottom) : null,
+          tipBottomToInputTop: (tipRect && inputRect) ? Math.round(inputRect.top - tipRect.bottom) : null,
+          visualMarginTop: visualStyle ? visualStyle.marginTop : null,
+          visualMarginBottom: visualStyle ? visualStyle.marginBottom : null,
+          tipMarginBottom: tipStyle ? tipStyle.marginBottom : null
+        });
+      }
+
+      function logMaterialCompanyMetrics(runId) {
+        var page = document.getElementById("view-material-company");
+        var titleWrap = page ? page.querySelector(".legacy-title-wrap") : null;
+        var image = page ? page.querySelector('img[alt="氧化锆修复产品认证图"]') : null;
+        var brandTitle = page ? page.querySelector(".legacy-card-title") : null;
+        var textSection = page ? page.querySelector('section[style*="Times New Roman"]') : null;
+        var p1 = textSection ? textSection.querySelector("p") : null;
+        var pageRect = page ? page.getBoundingClientRect() : null;
+        var titleWrapRect = titleWrap ? titleWrap.getBoundingClientRect() : null;
+        var imageRect = image ? image.getBoundingClientRect() : null;
+        var brandRect = brandTitle ? brandTitle.getBoundingClientRect() : null;
+        var textRect = textSection ? textSection.getBoundingClientRect() : null;
+        var textStyle = textSection ? window.getComputedStyle(textSection) : null;
+        var p1Style = p1 ? window.getComputedStyle(p1) : null;
+        debugLog(runId, "H11", "index.html:logMaterialCompanyMetrics", "material-company-metrics", {
+          viewportWidth: window.innerWidth,
+          isMaterialVisible: !!(page && page.style.display !== "none"),
+          pageWidth: pageRect ? Math.round(pageRect.width) : null,
+          titleToImageGap: (titleWrapRect && imageRect) ? Math.round(imageRect.top - titleWrapRect.bottom) : null,
+          imageToBrandGap: (imageRect && brandRect) ? Math.round(brandRect.top - imageRect.bottom) : null,
+          imageWidth: imageRect ? Math.round(imageRect.width) : null,
+          brandWidth: brandRect ? Math.round(brandRect.width) : null,
+          textLeft: textRect ? Math.round(textRect.left) : null,
+          textWidth: textRect ? Math.round(textRect.width) : null,
+          textLineHeight: textStyle ? textStyle.lineHeight : null,
+          textLetterSpacing: textStyle ? textStyle.letterSpacing : null,
+          p1FontSize: p1Style ? p1Style.fontSize : null,
+          p1LineHeight: p1Style ? p1Style.lineHeight : null
+        });
+      }
+
+      function logUiMismatchMetrics(runId) {
+        var materialTextSection = document.querySelector('#view-material-company section[style*="Times New Roman"]');
+        var materialTextStyle = materialTextSection ? window.getComputedStyle(materialTextSection) : null;
+        var splitCadcam = document.querySelector('.legacy-card-split-item[data-split="cadcam"]');
+        var splitCadcamStyle = splitCadcam ? window.getComputedStyle(splitCadcam) : null;
+        var cadcamIntro = document.querySelector('#view-cadcam section p');
+        var cadcamIntroStyle = cadcamIntro ? window.getComputedStyle(cadcamIntro) : null;
+        var productRows = document.querySelectorAll('#view-cadcam .cadcam-row-media');
+        var productLabel = productRows[1] ? productRows[1].querySelector('span') : null;
+        var productImages = productRows[1] ? productRows[1].querySelectorAll('img') : [];
+        var i;
+        var imageStats = [];
+        for (i = 0; i < productImages.length; i += 1) {
+          var img = productImages[i];
+          imageStats.push({
+            src: img.getAttribute('src') || '',
+            complete: !!img.complete,
+            naturalWidth: img.naturalWidth || 0,
+            naturalHeight: img.naturalHeight || 0,
+            loading: img.getAttribute('loading') || null,
+            decoding: img.getAttribute('decoding') || null
+          });
+        }
+        var perfEntries = [];
+        if (window.performance && window.performance.getEntriesByType) {
+          var resources = window.performance.getEntriesByType('resource');
+          for (i = 0; i < resources.length; i += 1) {
+            var r = resources[i];
+            if (r && r.name && (r.name.indexOf('/4.jpg') >= 0 || r.name.indexOf('/7.png') >= 0 || r.name.indexOf('/8.png') >= 0 || r.name.indexOf('/5.png') >= 0 || r.name.indexOf('/6.png') >= 0)) {
+              perfEntries.push({
+                name: r.name.slice(-40),
+                duration: Math.round(r.duration),
+                transferSize: r.transferSize || 0
+              });
+            }
+          }
+        }
+        debugLog(runId, "H12", "index.html:logUiMismatchMetrics", "ui-mismatch-metrics", {
+          materialVisible: document.getElementById('view-material-company') ? document.getElementById('view-material-company').style.display !== 'none' : null,
+          cadcamVisible: document.getElementById('view-cadcam') ? document.getElementById('view-cadcam').style.display !== 'none' : null,
+          materialTextAlign: materialTextStyle ? materialTextStyle.textAlign : null,
+          materialLineHeight: materialTextStyle ? materialTextStyle.lineHeight : null,
+          materialLetterSpacing: materialTextStyle ? materialTextStyle.letterSpacing : null,
+          splitCadcamClientWidth: splitCadcam ? splitCadcam.clientWidth : null,
+          splitCadcamScrollWidth: splitCadcam ? splitCadcam.scrollWidth : null,
+          splitCadcamFontSize: splitCadcamStyle ? splitCadcamStyle.fontSize : null,
+          splitCadcamWraps: splitCadcam ? (splitCadcam.scrollHeight > splitCadcam.clientHeight) : null,
+          cadcamIntroLineHeight: cadcamIntroStyle ? cadcamIntroStyle.lineHeight : null,
+          cadcamIntroLetterSpacing: cadcamIntroStyle ? cadcamIntroStyle.letterSpacing : null,
+          productLabelTop: productLabel ? Math.round(productLabel.getBoundingClientRect().top) : null,
+          productImgTop: productImages[0] ? Math.round(productImages[0].getBoundingClientRect().top) : null,
+          productImageStats: imageStats,
+          resourcePerf: perfEntries
+        });
+      }
+
+      renderView(getParam("view") || "login");
+      bindFlow();
+      hydrateViewImages(getParam("view") || "login");
+      bindOtherModal();
+      logStylesheetState("pre-fix");
+      logHeroComputedSizes("pre-fix");
+      logDisplayContext("pre-fix");
+      logButtonMetrics("pre-fix");
+      logImageMetrics("pre-fix");
+      logSplitTextFit("pre-fix");
+      logCadcamRowLayout("pre-fix");
+      logLoginSpacingMetrics("pre-fix");
+      logMaterialCompanyMetrics("pre-fix");
+      logUiMismatchMetrics("pre-fix");
+      window.addEventListener("load", function () {
+        logHeroComputedSizes("pre-fix");
+        logDisplayContext("pre-fix");
+        logButtonMetrics("pre-fix");
+        logImageMetrics("pre-fix");
+        logSplitTextFit("pre-fix");
+        logCadcamRowLayout("pre-fix");
+        logLoginSpacingMetrics("pre-fix");
+        logMaterialCompanyMetrics("pre-fix");
+        logUiMismatchMetrics("pre-fix");
+        debugLog("pre-fix", "H4", "index.html:window-load", "document-ready-state", {
+          readyState: document.readyState,
+          title: document.title
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

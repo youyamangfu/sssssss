@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>跳转中...</title>
+</head>
+<body>
+  <script>
+    (function () {
+      var target = "./html/index.html";
+      var query = window.location.search || "";
+      if (query) {
+        target += query;
+      }
+      window.location.replace(target);
+    })();
+  </script>
+</body>
+</html>
